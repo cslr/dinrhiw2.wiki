@@ -1,6 +1,9 @@
 LIST:
 
-* make all initialization codes (LBFGS, BFGS, NNGradDescent) to use PCA-prepriming, THEORY: should we calculate E[g(x)] term differently?
+* BFGS and L-BFGS code seem to SIGSEGV after apt-get update, try to figure out why.. is this bug in my code, in libraries, compiler or somewhere else.
+
+
+* make all initialization codes (LBFGS, BFGS, NNGradDescent) to use PCA-prepriming(??), THEORY: should we calculate E[g(x)] term differently?
 * move improvements from LBFGS and "grad" to parallel versions and BFGS
 * SCALABILITY: conffile.load() cannot load large networks
 * SCALABILITY: "grad" should scale to VERY LARGE dimensions and datasets
