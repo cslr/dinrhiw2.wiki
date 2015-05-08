@@ -3,6 +3,7 @@ The library can be tricky to get working. Here are basic instructions.
     svn checkout source code
     cd dinrhiw
     ./build.sh
+    apt-get install pkg-config
     apt-get install libgmp-dev
     apt-get install libopenblas-dev
     apt-get install libz-dev
