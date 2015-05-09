@@ -1,26 +1,22 @@
 #summary read me first
 
-Developed between 2002-2004, 2013-.
+Developed between 2002-2004, 2013-2015.
 
 Machine learning component contains: 
 
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
   * multistart L-BFGS neural network 2nd order optimizer
   * basic BayesianNeuralNetwork using adaptive hybrid monte carlo sampling
-  * principal component analysis (PCA) and independent component analysis (ICA) preprocessing methods
+  * principal component analysis (PCA) and independent component analysis (ICA) preprocessing methods including symmetric eigenvalue decomposition code (eig)
   * multistart gradient descent optimizer for neural networks
   * multi-threaded (multicore CPUs) code to support parallel search
   * uses BLAS interface for matrix/vector math which is optimized for speed
-  * heuristics to pre-train deep neural network parameters (see my [https://code.google.com/p/dinrhiw2/wiki/DeepICAWeightInitialization deep ica notes])
   * supports comma-separated CSV ascii file import/export
 
-Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..). The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
-
-*CompilationInstructions*
-
+Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 ## LICENSE
 
-LGPL license. Links with BSD-style libraries (zlib, gmp and blas).
+BSD license. Links with other BSD-style libraries (zlib, gmp and blas).
 
 Afaik. G++ runtime exception should allow C++ code to be LGPL library instead of GPL.
 
@@ -51,11 +47,11 @@ are the primary classes and tools to look at and use. Also read HowToLearnFromDa
 
 ## TODO
 
-  * restricted deep boltzman machines for pre-training (deep) neural networks
+  * stacked restricted deep boltzman machines for pre-training (deep) neural networks
   * cleanup the code and remove classes that are not needed and don't belong to this library
-  * migrate away from posix threads to c++11 threading, improve threading code
+  * improve threading code: fix known minor race conditions in parallel code
   * try to remove few direct x86 dependencies (cpuid instruction)
-  * test and improve algorithms so that they work with real-world data: MNIST handwritten digits training data (784 dimensional input data) 
+  * test and improve algorithms so that they work well with real-world data: MNIST handwritten digits training data (784 dimensional input data) 
   * small things: write bash autocomplete scripts for nntool and dstool
 
 
