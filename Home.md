@@ -55,8 +55,6 @@ are the primary classes and tools to look at and use. Also read HowToLearnFromDa
   * small things: write bash autocomplete scripts for nntool and dstool
 
 
-There are better free libraries available so there is no much point in developing this library much further (except from the point of enough competition which keeps OS model working). However, development of *nntool* and other command-line tools to do *machine learning using shell scripts is maybe interesting*. To support this *nntool* and *dstool* command line tools should be developed as easy to use from command line as possible.
-
 ## PLATFORMS 
 
 The software has been developed in Linux (x86 and amd64). It compiles with MINGW/Windows compiler but crashes because of strange bugs. It has been reported to work correctly in Cygwin 32bit environment (but cygwin license is a problem). Currently there are few x86 specific instructions (CPUID) and assumptions (size of int and float etc) so only x86 and amd64/x86_64 are fully supported.
