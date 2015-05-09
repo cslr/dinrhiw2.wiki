@@ -52,6 +52,7 @@ are the primary classes and tools to look at and use. Also read HowToLearnFromDa
   * improve threading code: fix known minor race conditions in parallel code
   * try to remove few direct x86 dependencies (cpuid instruction)
   * test and improve algorithms so that they work well with real-world data: MNIST handwritten digits training data (784 dimensional input data) 
+  * PROPER DOCUMENTATION
   * small things: write bash autocomplete scripts for nntool and dstool
 
 
