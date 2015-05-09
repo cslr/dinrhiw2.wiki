@@ -68,3 +68,5 @@ If you like this software and want it to be successful, please [https://www.payp
 ## CONTACT DETAILS
 
 Tomas Ukkonen [mailto:tomas.ukkonen@iki.fi]
+
+Previous locations of this project were SourceForge (LGPL license) and GoogleCode (BSD license) but GitHub is now (2015) the official location of this project.
