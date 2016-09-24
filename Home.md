@@ -16,7 +16,7 @@ Machine learning component contains:
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 ## LICENSE
 
-BSD license. Links with other BSD-style libraries (zlib, gmp and blas).
+LGPL license. Links with other BSD-style libraries (zlib, gmp and blas).
 
 Afaik. G++ runtime exception should allow C++ code to be LGPL library instead of GPL.
 
