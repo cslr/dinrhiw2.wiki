@@ -76,7 +76,11 @@ The software has been developed in Linux (x86 and amd64). It compiles with MINGW
 
 ## DONATE
 
-If you like this software and want it to be successful, please [https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7SH2EQU7RAY82 donate money].
+If you like this software and want it to be successful, please 
+
+[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7SH2EQU7RAY82 donate money].
+
+Bitcoin donations: 33B9grUdi7YfgCv7A8mAAHJ7urj6sJnTWL
 
 ## CONTACT DETAILS
 
