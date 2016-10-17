@@ -59,6 +59,8 @@ class DBN<> (work in progress, untested)
 
 Currently it is not possible to convert trained DBN into supervised neural network (TODO) nor optimize the whole DBN network globally (optimization happens one layer at the time).
 
+For mathematical documentation, read: [RBM notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/RBM_notes.pdf) and [bayesian neural network notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/bayesian_neural_network_notes.pdf).
+
 ## TODO
 
   * stacked restricted deep boltzman machines for pre-training (deep) neural networks
