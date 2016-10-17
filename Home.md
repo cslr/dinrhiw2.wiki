@@ -1,6 +1,6 @@
 #Dinrhiw2 read me first
 
-Developed between 2002-2004, 2013-2016.
+Developed between 2002-2004, 2013-2016. Picture: GB-RBM reconstructed data (red) from examples (green).
 
 ![GB-RBM reconstructed data (red) from examples (green)](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/eight8-reconstruct2.png)
 
