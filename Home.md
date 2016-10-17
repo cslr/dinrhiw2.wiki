@@ -20,9 +20,11 @@ Additionally, the library contains basic linear algebra and various other genera
 
 ## LICENSE
 
-LGPL license. Links with other BSD-style libraries (zlib, gmp and blas).
+Release are distributed using LGPL license. Links with other BSD-style libraries (zlib, gmp and blas).
 
 Afaik. G++ runtime exception should allow C++ code to be LGPL library instead of GPL.
+
+Commercial license is available for willing to pay. Contact author(s) for details.
 
 ## PLAN
 
