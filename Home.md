@@ -88,4 +88,4 @@ Bitcoin donations: 33B9grUdi7YfgCv7A8mAAHJ7urj6sJnTWL
 
 Tomas Ukkonen [mailto:tomas.ukkonen@iki.fi]
 
-Previous locations of this project were SourceForge (LGPL license) and GoogleCode (BSD license) but GitHub is now (2015) the official location of this project.
+GitHub is now (2015) the official location of this project.
