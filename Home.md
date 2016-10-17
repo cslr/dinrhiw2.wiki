@@ -52,6 +52,7 @@ tools/dstool
 are the primary classes and tools to look at and use. Also read HowToLearnFromData page. Those interested in deep learning, read docs/RBM_notes.tm and src/neuralnetwork/tst/test.cpp rbm_test() and look at classes:
 
 class GBRBM<>
+
 class BBRBM<> (untested)
 
 
