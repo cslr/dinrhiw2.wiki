@@ -1,6 +1,6 @@
 #summary read me first
 
-Developed between 2002-2004, 2013-2015.
+Developed between 2002-2004, 2013-2016.
 
 Machine learning component contains: 
 
@@ -14,6 +14,9 @@ Machine learning component contains:
   * supports comma-separated CSV ascii file import/export
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
+
+![GB-RBM reconstructed data (red) from examples (green)](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/eight8-reconstruct2.png)
+
 ## LICENSE
 
 LGPL license. Links with other BSD-style libraries (zlib, gmp and blas).
