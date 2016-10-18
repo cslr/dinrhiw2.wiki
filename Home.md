@@ -55,7 +55,7 @@ are the primary classes and tools to look at and use. Also read HowToLearnFromDa
 
 class GBRBM<>
 
-class BBRBM<> (work in progress, untested)
+class BBRBM<> (not implemented yet!) (see class RBM<>)
 
 class DBN<> (work in progress, untested)
 
