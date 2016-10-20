@@ -22,11 +22,11 @@ Compiles both on Linux and on Windows (GCC).
 
 ## LICENSE
 
-Release are distributed using LGPL license. Links with other BSD-style libraries (zlib, gmp and blas).
+Releases are distributed using GNU GPL license. Links with other BSD-style libraries (zlib, gmp and blas).
 
-Afaik. G++ runtime exception should allow C++ code to be LGPL library instead of GPL.
-
-Commercial license is available for willing to pay. Contact author(s) for details.
+Commercial license is available for willing to pay. Contact author(s) for details. 
+Author(s) (Tomas Ukkonen) keep full rights to use library in any way he or she wants in the future  
+including releases under different licenses.
 
 ## PLAN
 
