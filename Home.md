@@ -55,11 +55,11 @@ are the primary classes and tools to look at and use. Also read HowToLearnFromDa
 
 class GBRBM<>
 
-class BBRBM<> (not implemented yet!) (see class RBM<>)
+class BBRBM<>
 
-class DBN<> (work in progress, untested)
+class DBN<>
 
-Currently it is not possible to convert trained DBN into supervised neural network (TODO) nor optimize the whole DBN network globally (optimization happens one layer at the time).
+It is possible to convert layer-by-layer optimized DBN into feedforward supervised neural network.
 
 For mathematical documentation, read: [RBM notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/RBM_notes.pdf) and [bayesian neural network notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/bayesian_neural_network_notes.pdf).
 
