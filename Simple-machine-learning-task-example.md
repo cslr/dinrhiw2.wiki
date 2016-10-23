@@ -43,6 +43,8 @@ The data looks good but requires some preprocessing in order for import of data 
 
 OK. That was simple but not totally straight-forward to write but once you have write few of these conversion scripts they are simple variations of each other.
 
+![Dinrhiw command-line](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/dinrhiw-command-line.png)
+
 Now we have two files **winequality.in** and **winequality.out**. The first one contains input variables of our problem and the other one the corresponding output values (wine quality).
 
 The next things we are going to do is to use **dstool** to import the data into binary format **nntool** can use and do some simple preprocessing for data in order for it to have correct range ~[-1,1] when using neural network.
