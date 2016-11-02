@@ -51,7 +51,7 @@ tools/nntool
 tools/dstool
 
 
-are the primary classes and tools to look at and use. Also read HowToLearnFromData page. Those interested in deep learning, read docs/RBM_notes.tm and src/neuralnetwork/tst/test.cpp: rbm_test() and look at classes:
+are the primary classes and tools to look at and use. Also read HowToLearnFromData page. Those interested in pretraining weights using RBMs, read docs/RBM_notes.tm and src/neuralnetwork/tst/test.cpp: rbm_test() and look at classes:
 
 class GBRBM<>
 
@@ -59,7 +59,7 @@ class BBRBM<>
 
 class DBN<>
 
-It is possible to convert layer-by-layer optimized DBN into feedforward supervised neural network.
+It is possible to convert layer-by-layer optimized DBN into feedforward supervised neural network (use --deep switch in nntool).
 
 For mathematical documentation, read: [RBM notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/RBM_notes.pdf) and [bayesian neural network notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/bayesian_neural_network_notes.pdf).
 
