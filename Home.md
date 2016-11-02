@@ -14,7 +14,7 @@ Machine learning component contains:
   * multi-threaded (multicore CPUs) code to support parallel search
   * uses BLAS interface for matrix/vector math which is optimized for speed
   * supports comma-separated CSV ascii file import/export
-  * experimental branch (RBM_test) has support for building blocks for DBN (GB-RBM and BB-RBM)..
+  * experimental branch (RBM_test) has support for DBN (GB-RBM and BB-RBM)..
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 
@@ -22,9 +22,9 @@ Compiles both on Linux and on Windows (GCC).
 
 ## LICENSE
 
-Releases are distributed using GNU GPL license. Links with other BSD-style libraries (zlib, gmp and blas).
+Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries (zlib, gmp and blas).
 
-Commercial license is available for willing to pay. Contact author(s) for details. 
+Commercial license is available for those willing to pay. Contact author(s) for details. 
 Author(s) (Tomas Ukkonen) keep full rights to use library in any way he or she wants in the future  
 including releases under different licenses.
 
