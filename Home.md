@@ -14,7 +14,8 @@ Machine learning component contains:
   * multi-threaded (multicore CPUs) code to support parallel search
   * uses BLAS interface for matrix/vector math which is optimized for speed
   * supports comma-separated CSV ascii file import/export
-  * experimental branch (RBM_test) has support for DBN (GB-RBM and BB-RBM)..
+  * experimental branch (RBM_test) has support for DBN (GB-RBM & BB-RBM)
+  * experimental branch has a primitive support for recurrent neural networks
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 
@@ -38,17 +39,15 @@ class nnetwork<>
 
 class dataset<>
 
-class BFGS<>
+class LBFGS<>
 
-class BFGS_nnetwork<> (neural network BFGS optimizer)
-
-class NNGradDescent<> (parallel neural network gradient descent)
+class LBFGS_nnetwork<> (neural network LBFGS optimizer)
 
 class HMC<> (parallel hamiltonian monte carlo sampling for neural networks)
 
-tools/nntool
+**tools/nntool**
 
-tools/dstool
+**tools/dstool**
 
 
 are the primary classes and tools to look at and use. Also read HowToLearnFromData page. Those interested in pretraining weights using RBMs, read docs/RBM_notes.tm and src/neuralnetwork/tst/test.cpp: rbm_test() and look at classes:
@@ -59,17 +58,22 @@ class BBRBM<>
 
 class DBN<>
 
-It is possible to convert layer-by-layer optimized DBN into feedforward supervised neural network (use --deep switch in nntool).
+It is possible to convert layer-by-layer optimized DBN into feedforward supervised neural network.
 
 For mathematical documentation, read: [RBM notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/RBM_notes.pdf) and [bayesian neural network notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/bayesian_neural_network_notes.pdf).
 
+Recurrent neural networks are activated using --recurrent DEPTH and --pseudolinear switches in nntool. For more information read:
+
+class rLBFGS_nnetwork<>
+
+which trains recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
+
 ## TODO
 
-  * stacked restricted deep boltzman machines for pre-training (deep) neural networks
   * cleanup the code and remove classes that are not needed and don't belong to this library
   * improve threading code: fix known minor race conditions in parallel code
   * try to remove few direct x86 dependencies (cpuid instruction)
-  * test and improve algorithms so that they work well with real-world data: MNIST handwritten digits training data (784 dimensional input data) 
+  * test and improve algorithms so that they work well with real-world data 
   * PROPER DOCUMENTATION
   * small things: write bash autocomplete scripts for nntool and dstool
 
