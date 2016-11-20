@@ -9,8 +9,7 @@ Machine learning component contains:
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
   * multistart L-BFGS neural network 2nd order optimizer
   * basic BayesianNeuralNetwork using adaptive hybrid monte carlo sampling
-  * principal component analysis (PCA) and independent component analysis (ICA) preprocessing methods including symmetric eigenvalue decomposition code (eig)
-  * multistart gradient descent optimizer for neural networks
+  * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
   * multi-threaded (multicore CPUs) code to support parallel search
   * uses BLAS interface for matrix/vector math which is optimized for speed
   * supports comma-separated CSV ascii file import/export
