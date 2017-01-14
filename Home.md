@@ -10,7 +10,7 @@ Machine learning component contains:
   * multistart L-BFGS neural network 2nd order optimizer
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
-  * basic Hidden Markov Model (HMM) code (src/hmm/HMM.h)
+  * basic Hidden Markov Model (HMM) code
   * multi-threaded (multicore CPUs) code to support parallel search
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
