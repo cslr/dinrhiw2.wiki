@@ -80,7 +80,7 @@ which trains recurrent nnetwork using LBFGS. For examples, look at src/neuralnet
 
 ## PLATFORMS 
 
-The software has been developed in Linux (x86 and amd64). It compiles with MINGW/Windows compiler but crashes because of strange bugs. It has been reported to work correctly in Cygwin 32bit environment (but cygwin license is a problem). Currently there are few x86 specific instructions (CPUID) and assumptions (size of int and float etc) so only x86 and amd64/x86_64 are fully supported.
+The software has been developed in Linux (x86 and amd64). It compiles with MINGW/Windows compiler. It has been reported to work correctly in Cygwin 32bit environment (but cygwin license is a problem). Currently there are few x86 specific instructions (CPUID) and assumptions (size of int and float etc) so only x86 and amd64/x86_64 are fully supported.
 
 ## DONATE
 
