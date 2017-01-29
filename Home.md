@@ -74,7 +74,7 @@ which trains recurrent nnetwork using LBFGS. For examples, look at src/neuralnet
   * improve threading code: fix known minor race conditions in parallel code
   * try to remove few direct x86 dependencies (cpuid instruction)
   * test and improve algorithms so that they work well with real-world data 
-  * PROPER DOCUMENTATION
+  * _PROPER DOCUMENTATION_ (these wiki pages are also slightly out of date)
   * small things: write bash autocomplete scripts for nntool and dstool
 
 
