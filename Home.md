@@ -15,7 +15,7 @@ Machine learning component contains:
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
   * experimental branch (RBM_test) has support for stacked RBMs (GB-RBM & BB-RBM)
-  * experimental branch has a primitive support for recurrent neural networks
+  * experimental branch now has a basic reinforcement learning code (discrete actions, continuous states)
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 
@@ -66,7 +66,7 @@ Recurrent neural networks are activated using --recurrent DEPTH and --pseudoline
 
 class rLBFGS_nnetwork<>
 
-which trains recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
+which trains a primitive recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
 
 ## TODO
 
@@ -80,7 +80,7 @@ which trains recurrent nnetwork using LBFGS. For examples, look at src/neuralnet
 
 ## PLATFORMS 
 
-The software has been developed in Linux (x86 and amd64). It compiles with MINGW/Windows compiler. It has been reported to work correctly in Cygwin 32bit environment (but cygwin license is a problem). Currently there are few x86 specific instructions (CPUID) and assumptions (size of int and float etc) so only x86 and amd64/x86_64 are fully supported.
+The software has been developed in Linux (x86 and amd64). It also compiles with MINGW/Windows compiler. It has been reported to work correctly in Cygwin 32bit environment (but cygwin license is a problem). Currently there are few x86 specific instructions (CPUID) and assumptions (size of int and float etc) so only x86 and amd64/x86_64 are fully supported.
 
 ## DONATE
 
