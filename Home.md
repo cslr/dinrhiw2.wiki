@@ -31,7 +31,7 @@ including releases under different licenses.
 
 ## PLAN
 
-There are no current plans to add new functionality but to do proper testing and bugfixing. If someone has motivation and time, implementing more advanced methods like recurrent, reinforcement and convolutional (sparse) neural networks would be interesting.
+There are no current plans to add new functionality but to do proper testing and bugfixing. If someone has motivation and time, implementing more advanced methods like deep, recurrent and convolutional (sparse) neural networks would be interesting.
 
 ## DOCUMENTATION
 
