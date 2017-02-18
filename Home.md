@@ -1,6 +1,6 @@
 #Dinrhiw2 read me first
 
-Developed between 2002-2004, 2013-2016. Picture: GB-RBM reconstructed data (red) from examples (green). Variance of input data is approximated more or less correctly.
+Developed between 2002-2004, 2013-2017. Picture: GB-RBM reconstructed data (red) from examples (green). Variance of input data is approximated more or less correctly.
 
 ![GB-RBM reconstructed data (red) from examples (green)](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/eight8-reconstruct2.png)
 
