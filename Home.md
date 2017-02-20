@@ -15,7 +15,8 @@ Machine learning component contains:
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
   * experimental branch (RBM_test) has support for stacked RBMs (GB-RBM & BB-RBM)
-  * experimental branch now has a basic reinforcement learning code (discrete actions, continuous states)
+  * experimental branch has a basic reinforcement learning code (discrete/continuous actions, continuous states)
+  * experimental branch has a basic recurrent neural network code using BBRBM output (RNN-RBM) 
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 
@@ -31,7 +32,7 @@ including releases under different licenses.
 
 ## PLAN
 
-There are no current plans to add new functionality but to do proper testing and bugfixing. If someone has motivation and time, implementing more advanced methods like deep, recurrent and convolutional (sparse) neural networks would be interesting.
+There are no current plans to add new functionality but to do proper testing and bugfixing. If someone has motivation and time, implementing more advanced methods like deep and convolutional (sparse) neural networks would be interesting.
 
 ## DOCUMENTATION
 
