@@ -16,7 +16,7 @@ Machine learning component contains:
   * supports CSV ascii file import/export
   * experimental branch (RBM_test) has support for stacked RBMs (GB-RBM & BB-RBM)
   * experimental branch has a basic reinforcement learning code (discrete/continuous actions, continuous states)
-  * experimental branch has a basic recurrent neural network code using BBRBM output (RNN-RBM) and variant of BPTT
+  * experimental branch has a basic recurrent neural network code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
 
