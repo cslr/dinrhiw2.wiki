@@ -5,7 +5,7 @@ Generic OpenBLAS must be compiled from source code. Because dinrhiw is using Ope
     USE_OPENMP=1
     FCOMMON_OPT=-fopenmp
 
-Then compile library with the command make NUM_THREADS=256 to have enough internal buffers for max 256-core system. However, because dinrhiw2 and most applications that use it are already multithreaded. Add the following lines to application code to disable OpenBLAS internal threading on Windows (on Linux OpenBLAS just magically seem to work):
+Then compile library with the command "make NUM_THREADS=256" to have enough internal buffers for max 256-core system. However, because dinrhiw2 and most applications that use it are already multithreaded. Add the following lines to application code to disable OpenBLAS internal threading on Windows (on Linux OpenBLAS just magically seem to work):
 
     #ifdef OPENBLAS
     #ifdef WINOS
