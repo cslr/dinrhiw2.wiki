@@ -14,3 +14,8 @@ Then compile library with the command "make NUM_THREADS=256" to have enough inte
     #endif
 
 TODO: is openblas_set_num_threads(1) really needed if NUM_THREADS=256 is large enough?
+
+Above still leads to "BLAS: Program is Terminated. Because you tried to allocate too many memory regions." to problem but not immediately. I will try to set FCOMMON_OPT to default one: 
+
+    FCOMMON_OPT=-frecursive
+
