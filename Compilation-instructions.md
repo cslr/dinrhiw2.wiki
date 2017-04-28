@@ -18,7 +18,7 @@ Or:
 4. if you care about speed, pre-install *OpenBLAS* before configure so it detects it and links to openblas instead of some more general slower library (alternatively, make sure that blas library it tries to link with as a default is FAST)
 5. after build.sh execute: *make; make makelib; su root; make install | tee install.log*
 
-After this go to *tools* subdirectory:
+After this go to *tools* subdirectory (you need to install Bison parser generator):
 
 1. *make; make install | tee install.log*
 
