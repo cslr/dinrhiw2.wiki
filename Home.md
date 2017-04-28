@@ -87,13 +87,12 @@ The software has been developed on Linux (x86 and amd64). It also compiles using
 
 ## DONATE
 
-If you like this software and want it to be successful, please donate money.
-[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7SH2EQU7RAY82].
+If you like this software and want it to be successful, please [donate money](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7SH2EQU7RAY82).
 
 Bitcoin donations: 33B9grUdi7YfgCv7A8mAAHJ7urj6sJnTWL
 
 ## CONTACT DETAILS
 
-Tomas Ukkonen [mailto:tomas.ukkonen@iki.fi]
+Tomas Ukkonen <tomas.ukkonen@iki.fi>
 
 GitHub is now (2015) the official location of this project.
