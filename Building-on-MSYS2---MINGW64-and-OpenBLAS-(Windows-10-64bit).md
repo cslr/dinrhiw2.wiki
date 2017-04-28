@@ -1,4 +1,4 @@
-Install custom compiler on top of [MSYS2](http://www.msys2.org/) environment from here: [here](https://sourceforge.net/projects/mingw-w64/). (add own compiler to the path)
+Install custom compiler on top of [MSYS2](http://www.msys2.org/) environment from [here](https://sourceforge.net/projects/mingw-w64/). (add own compiler to the path)
 
 Generic OpenBLAS must be compiled from source code. Because dinrhiw is using OpenMP edit Makefile.rule and set the following variables:
 
