@@ -1,3 +1,5 @@
+Install custom compiler on top of [MSYS2](http://www.msys2.org/) environment from here: [here](https://sourceforge.net/projects/mingw-w64/). (add own compiler to the path)
+
 Generic OpenBLAS must be compiled from source code. Because dinrhiw is using OpenMP edit Makefile.rule and set the following variables:
 
     DYNAMIC_ARCH=1
@@ -14,4 +16,6 @@ Then compile library with the command "make NUM_THREADS=256" to have enough inte
     #endif
 
 TODO: is openblas_set_num_threads(1) really needed if NUM_THREADS=256 is large enough?
+
+It is recommended that you build your own GMP and ZLIB library DLLs on Windows from source code using the MINGW-w64 compiler.
 
