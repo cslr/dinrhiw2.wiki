@@ -14,7 +14,7 @@ Machine learning component contains:
   * experimental branch (RBM_test) has support for stacked RBMs (GB-RBM & BB-RBM)
   * experimental branch has basic reinforcement learning code (discrete/continuous actions, continuous states)
   * experimental branch has basic recurrent neural network code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
-  * multi-threaded (multicore CPUs) code to support parallel search/optimization
+  * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::theads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
 
