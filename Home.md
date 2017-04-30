@@ -14,7 +14,7 @@ Machine learning component contains:
   * experimental branch (RBM_test) has support for stacked RBMs (GB-RBM & BB-RBM)
   * experimental branch has basic reinforcement learning code (discrete/continuous actions, continuous states)
   * experimental branch has basic recurrent neural network code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
-  * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::theads and OpenMP)
+  * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
 
@@ -23,6 +23,8 @@ Additionally, the library contains basic linear algebra and various other genera
 As of April 2017 there is ~100.000 lines of C++ code in the library.
 
 Compiles both on Linux and on Windows (GCC).
+
+NOTE: Please use experimental branch (RBM_test) if possible as the main branch is not actively maintained and I only plan to drop updates to it from experimental branch from time to time.
 
 ## LICENSE
 
