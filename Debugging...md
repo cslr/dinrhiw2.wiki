@@ -1,4 +1,4 @@
-Dinrhiw is a library containing complex mathematical algorithms so debugging it is challenging. 
+Dinrhiw is a library containing complex mathematical algorithms so debugging it can be challenging. 
 
 Firstly, when running the configure script there is _--enable-cppdebug_ command line switch to enable libstdc++ librrary's internal debugging which checks for things like out of bounds vector accesses and enables similar checks when using library's matrix and vertex classes.
 
