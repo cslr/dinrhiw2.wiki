@@ -1,6 +1,6 @@
 # dstool 
 
-Dstool is a helper program for nntool which will be probably merged with nntool at some point. It reads comma-separated CVS-formatted ASCII data and stores it into a format nntool can understand. 
+Dstool is a helper program for nntool which will be probably merged with nntool at some point. It reads comma-separated CVS-formatted ASCII data and stores it into a format nntool can understand.  
 
 **DATAFILE** <=> **DSTOOL** <=> **NNTOOL**
 
