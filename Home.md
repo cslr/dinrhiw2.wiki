@@ -34,7 +34,11 @@ including releases under different licenses.
 
 ## PLAN
 
-There are no current plans to add new functionality but to do proper testing and bugfixing. If someone has motivation and time, implementing more advanced methods like deep and convolutional (sparse) neural networks would be interesting.
+Implement more modern algorithms using C++: 
+
+  * convolutional (sparse) neural networks
+  * LSTM RNNs
+
 
 ## DOCUMENTATION
 
