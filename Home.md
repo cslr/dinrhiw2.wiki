@@ -34,7 +34,7 @@ including releases under different licenses.
 
 ## PLAN
 
-Implement more modern algorithms using C++: 
+Implement more modern algorithms (C++): 
 
   * convolutional (sparse) neural networks
   * LSTM RNNs
