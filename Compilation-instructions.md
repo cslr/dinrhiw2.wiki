@@ -7,6 +7,7 @@ The library can be tricky to get working. Here are basic instructions.
     apt-get install libgmp-dev
     apt-get install libopenblas-dev
     apt-get install libz-dev
+    apt-get install bison
     ./configure
     make
 
