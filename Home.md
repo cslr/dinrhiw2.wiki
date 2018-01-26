@@ -102,6 +102,6 @@ Bitcoin donations: 33B9grUdi7YfgCv7A8mAAHJ7urj6sJnTWL
 
 Tomas Ukkonen <tomas.ukkonen@iki.fi>
 
-I'm interested in career opportunities so if you are hiring, contact me.
+I'm interested in career opportunities, so if you are hiring, contact me.
 
 GitHub is now (2015) the official location of this project.
