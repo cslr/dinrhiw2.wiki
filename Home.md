@@ -1,4 +1,4 @@
-Developed between 2002-2004, 2013-2017. Picture: GB-RBM reconstructed data (red) from examples (green). Variance of input data is approximated more or less correctly.
+Developed between 2002-2004, 2013-2018. Picture: GB-RBM reconstructed data (red) from examples (green). Variance of input data is approximated more or less correctly.
 
 **Use an experimental source code branch (RBM_test) instead of an outdated main branch.**
 
