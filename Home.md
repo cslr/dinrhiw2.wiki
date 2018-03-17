@@ -85,7 +85,6 @@ which trains a primitive recurrent nnetwork using LBFGS. For examples, look at s
   * cleanup the code and remove classes that are not needed and don't belong to this library
   * improve threading code: fix known minor race conditions in parallel code
   * try to remove few direct x86 dependencies (cpuid instruction)
-  * test and improve algorithms so that they work well with real-world data 
   * _PROPER DOCUMENTATION_ (these wiki pages are also slightly out of date)
   * small things: write bash autocomplete scripts for nntool and dstool
 
