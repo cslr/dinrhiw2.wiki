@@ -8,16 +8,16 @@ Machine learning component contains:
   * multistart L-BFGS neural network 2nd order optimizer
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
-  * basic Hidden Markov Model (HMM) code
-  * experimental branch (RBM_test) has support for stacked RBMs (GB-RBM & BB-RBM) [EXPERIMENTAL]
-  * (experimental branch has basic reinforcement learning code (discrete/continuous actions, continuous states))[EXPERIMENTAL CODE]
-  * experimental branch has basic recurrent neural network code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
+  * basic Hidden Markov Model (HMM) codes
+  * Stacked RBMs (GB-RBM & BB-RBM)
+  * [EXPERIMENTAL CODE]: (experimental branch has a basic reinforcement learning code (discrete/continuous actions, continuous states))
+  * recurrent neural network code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
-  * self-organizing map, hermite curve interpolation, quaternion, 3d matrix rotation and other codes
+  * self-organizing map, quaternion, 3d matrix rotation and other codes
 
-Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses few C++11 features meaning that only the newest GCC C++ compilers are likely to work. 
+Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES..), arbitrary precision numbers C++ library etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses C++11 features meaning that only a new GCC C++ compiler is likely to work. 
 
 As of April 2017 there is ~100.000 lines of C++ code in the library.
 
@@ -29,7 +29,7 @@ NOTE: Please use experimental branch (RBM_test) if possible as the main branch i
 
 Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries (zlib, gmp and blas).
 
-Commercial license is also available. Contact author(s) for details. 
+Commercial license is also available. C++ implementation allows integration of machine learning into native C++ applications. Contact author(s) for details. 
 Author(s) (Tomas Ukkonen) keep full rights to use library in any way he or she wants in the future  
 including releases under different licenses.
 
