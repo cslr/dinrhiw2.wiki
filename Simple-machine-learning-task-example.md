@@ -16,7 +16,7 @@ Specifically, we are going to do machine learning to predict wine quality of dif
 
     wget http://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-white.csv
 
-The data looks good but requires some preprocessing in order for import of data to the tool chain works. For preprocessing we are going to use perl and write a short script that divides data into 1) input and output files, 2) removes initial labels and 3) removes separators between numbers.
+The data looks good but requires some preprocessing. For preprocessing we are going to use perl and write a short script that divides data into 1) input and output files, 2) removes initial labels and 3) removes separators between numbers.
 
     #!/usr/bin/perl
     
