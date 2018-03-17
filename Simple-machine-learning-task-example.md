@@ -72,12 +72,12 @@ Tells nntool to be:
 1. be verbose (**-v**)
 2. use 200 seconds for optimization (**--time**)
 3. read data from **wine-test.ds** file
-4. specifies neural network architecture using special **?-20-?*' marking where ? is input/output dimension that is autodetected by nntool from dataset file (so the network architecture will be 11-20-1
+4. specifies neural network architecture using special **?-20-?*' marking where ? is input/output dimension that is autodetected by nntool from dataset file (so the network architecture will be 11-20-1)
 5. defines configuration file where the model parameters are saved (or loaded): **winenn.cfg**
 6. and finally sets the optimization method **parallelbfgs** (parallel multistart bfgs method which is the best for small networks).
 7. there is cross-validation (early stopping) because **--overfit** parameter is not given meaning that data is divided to training and testing sets and optimization in the training dataset is only continued as long as it improves performance in a testing dataset
 
-After running 200 seconds the program then stores the results into winenn.cfg file which is used immediately to calculate average error in a dataset (the numbers displayed during optimization process are approximations).
+After running 200 seconds the program stores the results into winenn.cfg file which is used immediately to calculate average error in a dataset (the numbers displayed during optimization process are approximations).
 
     nntool -v wine-test.ds ?-20-? winenn.cfg use
 
