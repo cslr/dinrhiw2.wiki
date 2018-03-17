@@ -39,8 +39,9 @@ Implement more modern algorithms (C++):
 
   * convolutional (sparse) neural networks
   * LSTM RNNs
-  * add linear algebra support for TensorFlow so there could be accelerated CUDA support
-  * variational autoencoder and variational bayesian neural network
+  * Evolution Strategies
+  * add TensorFlow support for linear algebra code to get accelerated CUDA support
+  * variational autoencoder and variational bayesian deep neural network
 
 
 ## DOCUMENTATION
