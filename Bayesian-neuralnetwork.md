@@ -23,6 +23,6 @@ which will run into problems when there is multiple good weight configurations i
 
 It should then lead to the correct output when there are multiply good local minimas for weights (local modes of the p(w|data) distribution). To support this, neural network configuration files contain multiple different weight configurations that are samples from p(w|data).
 
-TODO: in practice we need to estimate convergence of HMC sampling and should do sophisticated clustering of p(w|data) samples in order to detect largest global mode (global minimum/maximum) that could be used as the best solution instead of expected output E{y|w}. But **the best** solution we want to select now really now depends on the problem and how we want to define "the best" output.
+TODO: in practice we need to estimate convergence of HMC sampling and should do sophisticated clustering of p(w|data) samples in order to detect largest global mode (global minimum/maximum) that could be used as the best solution instead of expected output E{y|w}. But **the best** solution we want to select now really depends on the problem and how we want to define "the best" output.
 
-In some complex problems HMC bayesian neural network results to 10-20% better results than using gradient descent code. Additionally it is possible to estimate variance (uncertainty) of the output and reject outputs that have too high uncertainty.
+In some complex problems HMC bayesian neural network results to 10-20% better results than using gradient descent code. Additionally it is possible to estimate variance (uncertainty) of the output and reject outputs that have too high uncertainty etc.
