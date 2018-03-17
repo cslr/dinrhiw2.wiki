@@ -21,7 +21,7 @@ y = f(x,E{w}),
 
 which will run into problems when there is multiple good weight configurations in the data (samples from p(w|data) has multiple local modes (local maximas).
 
-It should then lead to the correct output when there are multiply good local minimas for weights (local modes of the p(w|data) distribution). To support this, neural network configuration files contain multiple different weight configurations that are samples from p(w|data).
+It should then lead to the correct output when there are multiply good local minimas for weights (local modes of the p(w|data) distribution). To support this, neural network configuration files save multiple different weight parameters that are samples from the posterior p(w|data).
 
 TODO: in practice we need to estimate convergence of HMC sampling and should do sophisticated clustering of p(w|data) samples in order to detect largest global mode (global minimum/maximum) that could be used as the best solution instead of expected output E{y|w}. But **the best** solution we want to select now really depends on the problem and how we want to define "the best" output.
 
