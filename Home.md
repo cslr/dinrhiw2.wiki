@@ -38,12 +38,9 @@ including releases under different licenses.
 
 Implement more modern algorithms (C++): 
 
+  * add cuBLAS support for accelerated BLAS routines
   * convolutional (sparse) neural networks
   * LSTM RNNs
-  * Evolution Strategies
-  * add TensorFlow support for linear algebra code to get accelerated CUDA support
-  * variational autoencoder and variational bayesian deep neural network
-
 
 ## DOCUMENTATION
 
