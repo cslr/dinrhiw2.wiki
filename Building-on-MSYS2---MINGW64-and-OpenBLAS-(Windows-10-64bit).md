@@ -1,5 +1,8 @@
 Install custom compiler on top of [MSYS2](http://www.msys2.org/) environment from [here](https://sourceforge.net/projects/mingw-w64/). (add own compiler to the path)
 
+    pacman -Syy base-devel
+    pacman -Syy gmp-devel
+
 Generic [OpenBLAS](http://www.openblas.net/) must be compiled from source code. Because dinrhiw is using OpenMP edit Makefile.rule and set the following variables:
 
     DYNAMIC_ARCH=1
