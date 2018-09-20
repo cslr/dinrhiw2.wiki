@@ -90,12 +90,6 @@ which trains a primitive recurrent nnetwork using LBFGS. For examples, look at s
 
 The software has been developed on Linux (x86 and amd64). It also compiles using MINGW-w64 64bit/Windows compiler (MSYS2 environment). It has been reported to work correctly in Cygwin 32bit environment (but cygwin license is a problem). Currently there are few x86 specific instructions (CPUID) and assumptions (size of int and float etc) so only x86 and amd64/x86_64 are fully supported.
 
-## DONATE
-
-If you like this software and want it to be successful, please [donate money](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7SH2EQU7RAY82).
-
-Bitcoin donations: 33B9grUdi7YfgCv7A8mAAHJ7urj6sJnTWL
-
 ## CONTACT DETAILS
 
 Tomas Ukkonen <tomas.ukkonen@iki.fi>
