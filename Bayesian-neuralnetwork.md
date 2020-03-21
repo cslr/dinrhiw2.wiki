@@ -26,3 +26,5 @@ It should then lead to the correct output when there are multiply good local min
 TODO: in practice we need to estimate convergence of HMC sampling and should do sophisticated clustering of p(w|data) samples in order to detect largest global mode (global minimum/maximum) that could be used as the best solution instead of expected output E{y|w}. But **the best** solution we want to select now really depends on the problem and how we want to define "the best" output.
 
 In some complex problems HMC bayesian neural network results to 10-20% better results than using gradient descent code. Additionally it is possible to estimate variance (uncertainty) of the output and reject outputs that have too high uncertainty etc.
+
+NOTE: HMC sampler uses gradient and because/if distribution tails between multiple good modes have almost zero probability this means our sampler doesn't NEVER find other modes of the weight distribution.
