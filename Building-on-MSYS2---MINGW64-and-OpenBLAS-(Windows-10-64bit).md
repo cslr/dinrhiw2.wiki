@@ -2,6 +2,8 @@ Install custom compiler on top of [MSYS2](http://www.msys2.org/) environment fro
 
     pacman -Syy base-devel
     pacman -Syy gmp-devel
+    
+    emacs -nw /etc/profile # add line "MSYS2_PATH_TYPE=inherit"
 
 Generic [OpenBLAS](http://www.openblas.net/) must be compiled from source code. Because dinrhiw is using OpenMP edit Makefile.rule and set the following variables:
 
