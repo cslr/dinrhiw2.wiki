@@ -8,8 +8,8 @@ Machine learning component contains:
   * multistart L-BFGS neural network 2nd order optimizer
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
-  * basic Hidden Markov Model (HMM) codes
-  * Stacked RBMs (GB-RBM & BB-RBM)
+  * basic Hidden Markov Model (HMM) codes 
+  * Stacked RBMs: GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
   * [EXPERIMENTAL CODE]: Variational Autoencoder code (VAE.h / VAE.cpp)
   * [EXPERIMENTAL CODE]: basic reinforcement learning code (discrete/continuous actions, continuous states)
   * [EXPERIMENTAL CODE]: parallel tempering sampling
