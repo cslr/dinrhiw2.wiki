@@ -10,6 +10,7 @@ Machine learning component contains:
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
   * basic Hidden Markov Model (HMM) codes
   * Stacked RBMs (GB-RBM & BB-RBM)
+  * [EXPERIMENTAL CODE]: Variational Encoder code
   * [EXPERIMENTAL CODE]: basic reinforcement learning code (discrete/continuous actions, continuous states)
   * [EXPERIMENTAL CODE]: parallel tempering sampling
   * recurrent neural network code and code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
