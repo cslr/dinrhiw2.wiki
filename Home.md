@@ -5,6 +5,7 @@ Developed between 2002-2004, 2013-2020. Picture: GB-RBM reconstructed data (red)
 Machine learning component contains: 
 
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
+  * deep learning works reasonable well with nntool ("grad" method (arch: DIM(X)-3*DIM(X)-3*DIM(X)...-DIM(Y)) and leaky ReLU non-linearity)
   * multistart L-BFGS neural network 2nd order optimizer
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
