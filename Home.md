@@ -11,10 +11,10 @@ Machine learning component contains:
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
   * basic Hidden Markov Model (HMM) codes 
   * Stacked RBMs: GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
-  * [EXPERIMENTAL CODE]: Variational Autoencoder code (VAE.h / VAE.cpp)
+  * Variational Autoencoder code (VAE.h / VAE.cpp)
   * [EXPERIMENTAL CODE]: basic reinforcement learning code (discrete/continuous actions, continuous states)
   * [EXPERIMENTAL CODE]: parallel tempering sampling
-  * recurrent neural network code and code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
+  * [EXPERIMENTAL CODE]: recurrent neural network code and code using BB-RBM output (RNN-RBM) and extended RTRL algorithm
   * datamining frequent sets from data
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
