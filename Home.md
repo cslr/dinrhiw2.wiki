@@ -7,6 +7,7 @@ Machine learning component contains:
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
   * deep learning works reasonable well with nntool ("grad" method (check script tools/test_titanic.sh) and leaky ReLU non-linearity)
   * multistart L-BFGS neural network 2nd order optimizer
+  * drop out heuristics for deep learning code
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig)
   * basic Hidden Markov Model (HMM) codes 
