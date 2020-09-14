@@ -34,8 +34,7 @@ NOTE: Please use experimental branch (RBM_test) if possible as the main branch i
 
 Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries (zlib, gmp and blas).
 
-Commercial license is also available. C++ implementation allows integration of machine learning into native C++ applications. Contact author(s) for details. 
-Author(s) (Tomas Ukkonen) keep full rights to use library in any way he or she wants in the future including releases under different licenses.
+Author (Tomas Ukkonen) keep full rights to use library in anyway he wants in the future including releases under different licenses.
 
 ## PLAN
 
