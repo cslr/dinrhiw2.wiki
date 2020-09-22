@@ -73,11 +73,11 @@ It is possible to convert layer-by-layer optimized DBN into feedforward supervis
 
 For mathematical documentation, read: [RBM notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/RBM_notes.pdf), [bayesian neural network notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/bayesian_neural_network_notes.pdf) and [recurrent neural network gradient notes](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/neural_network_gradient.pdf).
 
-Recurrent neural networks are activated using --recurrent DEPTH and --pseudolinear switches in nntool. For more information read:
+Recurrent neural networks are activated using --recurrent DEPTH in nntool. For more information read:
 
 class rLBFGS_nnetwork<>
 
-which trains a primitive recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
+which trains basic recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
 
 ## TODO
 
