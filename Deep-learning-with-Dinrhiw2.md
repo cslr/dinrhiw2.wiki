@@ -9,7 +9,6 @@ Residual neural networks are enabled automatically in neural network computation
 
 Commands needed to run deep feedforward code in nntool. Nntool's neural network architecture is INPUTDIM-20-20-20-20-20-..-20-20-OUTPUTDIM. The same number of neurons in middle layer activates jumps over every two layers so algorithm's calculates residuals to modify results from the previous layer.
 
-`
 cd dinrrhiw2
 ./build.sh
 sudo make install
@@ -17,7 +16,7 @@ cd tools
 make
 sudo make install
 ./test_data_residual.sh
-`
+
 
 
 ## Stacked RBM
