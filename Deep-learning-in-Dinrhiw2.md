@@ -22,7 +22,7 @@ Read the `test_data_residual.sh` script for example how to setup dense deep laye
 
 ## Stacked RBM
 
-some kind of support for deep learning and autoencoders through stacked RBMs
+Some kind of support for deep learning and autoencoders through stacked RBMs
 
 First compile dinrhiw2 and its tools as instructed elsewhere in this wiki. Then go to tools **tools** directory.
 
