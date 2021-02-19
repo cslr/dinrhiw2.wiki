@@ -17,7 +17,7 @@ Commands needed to run deep feedforward code in **nntool**. Nntool's neural netw
     sudo make install
     ./test_data_residual.sh
 
-Read `test_data_residual.sh` script for example how to setup dense deep layers using architecture with same number of neurons. Because skip connections are only calculate between even numbered layers using two layer skip, then middle layer can have much higher dimension making it possible to learn more complex functions INPUT-HIGH-LOW-HIGH-LOW-HIGH-LOW-..OUPUT.
+Read `test_data_residual.sh` script for example how to setup dense deep layers using architecture with same number of neurons. Because skip connections only calculate between even numbered layers using two layer skip, then middle layer can have much higher dimension making it possible to learn more complex functions INPUT-HIGH-LOW-HIGH-LOW-HIGH-LOW-..OUTPUT.
 
 ## Stacked RBM
 
