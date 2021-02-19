@@ -10,7 +10,7 @@ Machine learning component contains:
   * multistart L-BFGS neural network 2nd order optimizer
   * drop out heuristics for deep learning code
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
-  * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig) and linear ICA support
+  * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig) and linear ICA
   * Hidden Markov Model (HMM)
   * Variational Autoencoder code (VAE.h / VAE.cpp)
   * [EXPERIMENTAL CODE]: restricted boltzmann machines (RBM): GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
@@ -21,11 +21,11 @@ Machine learning component contains:
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
-  * t-SNE dimension reduction, self-organizing map (slow), quaternion, 3d matrix rotation and other codes
+  * t-SNE dimension reduction, SOM self-organizing map (slow), quaternion, 3d matrix rotation and other codes
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES, RSA..), arbitrary precision numbers etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses C++11 features meaning that only a new GCC C++ compiler is likely to work. 
 
-As of April 2017 there is ~100.000 lines of C++ code in the library.
+Since April 2017 there are ~100.000 lines of C++ code in the library.
 
 Compiles both on Linux and on Windows (GCC). 
 
