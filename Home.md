@@ -12,8 +12,8 @@ Machine learning component contains:
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
   * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig) and ICA support for PCAed data
   * Hidden Markov Model (HMM)
-  * restricted boltzmann machines (RBM): GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
   * Variational Autoencoder code (VAE.h / VAE.cpp)
+  * [EXPERIMENTAL CODE]: restricted boltzmann machines (RBM): GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
   * [EXPERIMENTAL CODE]: basic reinforcement learning code (discrete/continuous actions, continuous states)
   * [EXPERIMENTAL CODE]: parallel tempering sampling
   * [EXPERIMENTAL CODE]: recurrent neural network code and code using BB-RBM output (RNN-RBM) and BPTT algorithm
