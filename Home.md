@@ -53,6 +53,8 @@ class nnetwork<>
 
 class dataset<>
 
+class NNGradDescent<>
+
 class LBFGS<>
 
 class LBFGS_nnetwork<> (neural network LBFGS optimizer)
