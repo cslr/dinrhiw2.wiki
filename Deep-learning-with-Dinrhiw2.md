@@ -2,7 +2,7 @@ Dinrhiw2 has two different deep learning algorithms:
 * automatic residual neural network (enable it using _nn.setResidual(true)_ in the code) with leaky ReLU non-linearity. This code gives perfect results in 20 layer neural network with a simple test problem. At 40 layers results are still mostly correct but start detorrirating. Example script (nntool) is in _tools/test_data_residual.sh_.
 * experimental stacked RBM code which currently does not work very well (see script _test_data3_deep.s_h)
 
-# Deep feedforward
+# Deep residual learning
 
 Residual neural networks are enabled automatically in neural network computation and gradient calculation code. Residual neural network enables forward skips over every two layers (in even numbered layers, layers are numbered from zero). It is required that the number of neurons between layers is same so no information is lost.
 
