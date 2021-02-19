@@ -11,7 +11,7 @@ Commands needed to run deep feedforward code in **nntool**. Nntool's neural netw
 
     cd dinrhiw2
     ./build.sh
-    (CC=gcc-9 CXX=g++-9 ./configure)
+    (CC=gcc-9 CXX=g++-9 ./configure && make all)
     sudo make install
     cd tools
     make
