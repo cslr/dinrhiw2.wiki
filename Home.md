@@ -10,7 +10,7 @@ Machine learning component contains:
   * multistart L-BFGS neural network 2nd order optimizer
   * drop out heuristics for deep learning code
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
-  * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig) and ICA support for PCAed data
+  * principal component analysis (PCA) preprocessing method including symmetric eigenvalue decomposition code (eig) and linear ICA support
   * Hidden Markov Model (HMM)
   * Variational Autoencoder code (VAE.h / VAE.cpp)
   * [EXPERIMENTAL CODE]: restricted boltzmann machines (RBM): GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
