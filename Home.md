@@ -1,4 +1,4 @@
-Developed between 2002-2004, 2013-2020. Picture: GB-RBM reconstructed data (red) from examples (green). Variance/probability distribution of input data is approximated more or less correctly.
+Developed between 2002-2004, 2013-2021. Picture: GB-RBM reconstructed data (red) from examples (green). Variance/probability distribution of input data is approximated more or less correctly.
 
 ![GB-RBM reconstructed data (red) from examples (green)](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/eight8-reconstruct2.png)
 
