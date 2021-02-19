@@ -5,8 +5,8 @@ Developed between 2002-2004, 2013-2020. Picture: GB-RBM reconstructed data (red)
 Machine learning component contains: 
 
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
-  * C++ implementation (CPU) means the library should be better than Python or Java in real-time applications
-  * deep learning works reasonable well with nntool ("grad" method (check script tools/test_titanic.sh) and leaky ReLU non-linearity)
+  * C++ implementation (CPU) means the library should be better than Python or Java in real-time and stand-alone applications
+  * **deep learning** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, _test_data_residual.sh_ uses 20-40 layer residual neural network [20 layer works perfectly with a simple test problem, 40 layers still gives reasonable results)
   * multistart L-BFGS neural network 2nd order optimizer
   * drop out heuristics for deep learning code
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
