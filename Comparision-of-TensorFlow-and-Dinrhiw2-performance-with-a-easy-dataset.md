@@ -1,4 +1,4 @@
-There is comparision of learning results between TensorFlow and Dinrhiw2. Scripts `tensorflow_diabetes.py` and `test_diabetes.sh` train to learn if person have diabetes. The network is 10 layer residual neural network with leaky ReLU or ReLU non-linearities.
+There is comparision of learning results between TensorFlow and Dinrhiw2. Scripts `tensorflow_diabetes.py` and `test_diabetes.sh` train to learn if person have diabetes. The network is 10 layer residual neural network with ReLU (TensorFlow) or leaky ReLU (Dinrhiw2) non-linearities.
 
 ## Results:
 
