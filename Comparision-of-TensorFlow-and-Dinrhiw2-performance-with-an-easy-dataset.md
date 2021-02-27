@@ -1,4 +1,4 @@
-![TensorFlow logo](https://en.wikipedia.org/wiki/TensorFlow#/media/File:TensorFlowLogo.svg)There is comparision of learning results between TensorFlow and Dinrhiw2. Scripts `tensorflow_diabetes.py` and `test_diabetes.sh` in `tools` directory train to learn if person have diabetes. The network is 10 layer residual neural network with ReLU (TensorFlow) or leaky ReLU (Dinrhiw2) non-linearities.
+![TensorFlow logo](https://cdn1.vox-cdn.com/thumbor/fahJtrrcUz-E_bsvhvnJe_Cj1cc=/115x0:865x500/1280x854/cdn0.vox-cdn.com/uploads/chorus_image/image/49803501/tensorflow.0.0.jpg)There is comparision of learning results between TensorFlow and Dinrhiw2. Scripts `tensorflow_diabetes.py` and `test_diabetes.sh` in `tools` directory train to learn if person have diabetes. The network is 10 layer residual neural network with ReLU (TensorFlow) or leaky ReLU (Dinrhiw2) non-linearities.
 
 Dataset used is PIMA Diabetes public domain dataset available from Kaggle [site](https://www.kaggle.com/uciml/pima-indians-diabetes-database).
 
