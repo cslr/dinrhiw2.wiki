@@ -30,7 +30,7 @@ Since April 2017 there are ~100.000 lines of C++ code in the library.
 
 Compiles both on Linux and on Windows (GCC). 
 
-**GCC >= 9.x compiler is needed because GCC 8.x compiler has a bug in class random_device.**
+**GCC >= 9.x compiler is needed because GCC 8.x compiler seem to have a bug in class random_device (or enables bug in own code).**
 
 NOTE: Please use experimental branch (RBM_test) if possible as the main branch is not actively maintained and I only plan to drop updates to it from experimental branch from time to time.
 
