@@ -21,7 +21,7 @@ Machine learning component contains:
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL)
   * supports CSV ascii file import/export
-  * t-SNE dimension reduction, SOM self-organizing map (slow), simplex optimization
+  * t-SNE dimension reduction, SOM self-organizing map (slow), simplex optimization, 4th order Runge-Kutta numerical ODE solver
   * quaternion, 3d matrix rotation and other codes
 
 Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES, RSA..), arbitrary precision numbers etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses C++11 features meaning that only a new GCC C++ compiler is likely to work. 
