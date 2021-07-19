@@ -6,7 +6,8 @@ Machine learning component contains:
 
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
   * C++ implementation (CPU) means the library should be better than Python or Java in real-time and stand-alone applications (without GPU)
-  * **[deep learning](https://github.com/cslr/dinrhiw2/wiki/Deep-learning-in-Dinrhiw2)** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, `test_data_residual.sh` uses a 20-40 layer residual neural network [20 layers work perfectly with a simple test problem, 40 layers still give reasonable results])
+  * **[deep learning](https://github.com/cslr/dinrhiw2/wiki/Deep-learning-in-Dinrhiw2)** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, `test_data_residual.sh` uses a 20-40 layer residual neural network [20 layers work perfectly with a simple test problem, 40 layers still give reasonable results]). 
+  * There is also partial support for complex valued neural networks.
   * multistart L-BFGS neural network 2nd order optimizer
   * drop out heuristics for deep learning code
   * basic BayesianNeuralNetwork using hybrid monte carlo sampling
