@@ -17,7 +17,7 @@ Machine learning component contains:
   * [EXPERIMENTAL CODE]: restricted boltzmann machines (RBM): GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
   * [EXPERIMENTAL CODE]: basic reinforcement learning code (discrete/continuous actions, continuous states)
   * [EXPERIMENTAL CODE]: parallel tempering sampling
-  * [EXPERIMENTAL CODE]: recurrent neural network code and code using BB-RBM output (RNN-RBM) and BPTT algorithm
+  * [EXPERIMENTAL CODE]: recurrent neural network code and code using BPTT algorithm
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
   * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL). There is also experimental NVIDIA CUDA support but it is currently slow because of constant synchronizations between GPU RAM and PC's RAM.
   * supports CSV ascii file import/export
