@@ -5,7 +5,7 @@ Developed between 2002-2004, 2013-2021. Picture: GB-RBM reconstructed data (red)
 Machine learning component contains: 
 
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
-  * C++ implementation (CPU) means that the library should be better than Python or Java in real-time and stand-alone applications (laptops without GPU)
+  * C++ implementation (CPU) means that the library should be better than Python or Java in real-time and stand-alone applications (laptops without fast GPU)
   * **[deep learning](https://github.com/cslr/dinrhiw2/wiki/Deep-learning-in-Dinrhiw2)** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, `test_data_residual.sh` uses a 20-40 layer residual neural network [20 layers work perfectly with a simple test problem, 40 layers still give reasonable results]). 
   * There is partial support for complex valued neural networks.
   * multistart L-BFGS neural network 2nd order optimizer
