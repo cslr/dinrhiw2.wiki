@@ -36,7 +36,7 @@ NOTE: Please use experimental branch (RBM_test) if possible as the main branch i
 
 ## LICENSE
 
-Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries (zlib, gmp and blas).
+Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries ((zlib,) gmp and blas).
 
 Author (Tomas Ukkonen) keeps full rights to use library in anyway he wants in the future including releases under different licenses.
 
