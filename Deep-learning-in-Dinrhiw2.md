@@ -1,6 +1,6 @@
 Dinrhiw2 has two different deep learning algorithms:
 
-* automatic residual neural network (enable it using `nn.setResidual(true)` in code) with leaky ReLU non-linearity (`whiteice::nnetwork< whiteice::math::blas_real<double> >::rectifier`). The implementation gives perfect results in 20 layer neural network with a simple test problem. At 40 layers results are still mostly correct but starts deteriorating. Example script (nntool) is in `tools/test_data_residual.sh`.
+* automatic residual neural network (enable it using `nn.setResidual(true)` in code) with leaky ReLU non-linearity (`whiteice::nnetwork< whiteice::math::blas_real<double> >::rectifier`). The implementation gives perfect results in 20 layer neural network with a simple test problem. At 40 layers results are still mostly correct but starts deteriorating. Example script (nntool) is in `tools/test_data_residual.sh`. (You need to have same width neural net layers to have residual net)
 * experimental stacked RBM code which currently does not work very well (see script `test_data3_deep.sh`)
 
 ## Deep residual learning
