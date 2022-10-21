@@ -88,7 +88,7 @@ class rLBFGS_nnetwork<>
 which trains basic recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
 
 ## TODO
-
+  * OpenMP uses too many threads which is often slower than single threaded code. (FIX: use "OMP__NUM_THREADS=1" env variable)
   * cleanup the code and remove classes that are not needed and don't belong to this library
   * try to remove few direct x86 dependencies (cpuid instruction)
   * _PROPER DOCUMENTATION_ (these wiki pages are also slightly out of date)
