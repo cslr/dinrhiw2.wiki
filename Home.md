@@ -1,1 +1,1 @@
-[[https://github.com/cslr/dinrhiw2/wiki/DINRHIW2-Machine-Learning-Library]]
+Go to: [[https://github.com/cslr/dinrhiw2/wiki/DINRHIW2-Machine-Learning-Library]]
