@@ -1,3 +1,5 @@
+There is dinrhiw2-private repository too which contains latest updates to library (now ’superreso’ number theoretic extension).
+
 Developed between 2002-2004, 2013-2022. Picture: GB-RBM reconstructed data (red) from examples (green). Variance/probability distribution of the input data is approximated more or less correctly.
 
 ![GB-RBM reconstructed data (red) from examples (green)](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/eight8-reconstruct2.png)
