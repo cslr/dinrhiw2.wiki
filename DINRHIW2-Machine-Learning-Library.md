@@ -1,5 +1,3 @@
-There is dinrhiw2-private repository too which contains latest updates to library (new numbers in neural networks through number theoretic extension. ’sgrad’ command in nntool)
-
 Developed between 2002-2004, 2013-2023. Picture: GB-RBM reconstructed data (red) from examples (green). Variance/probability distribution of the input data is approximated more or less correctly.
 
 ![GB-RBM reconstructed data (red) from examples (green)](https://github.com/cslr/dinrhiw2/blob/RBM_test/docs/eight8-reconstruct2.png)
@@ -9,6 +7,7 @@ Machine learning component contains:
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
   * C++ implementation (CPU) means that the library should be better than Python or Java in real-time and stand-alone applications (binaries for laptops without fast GPU)
   * **[deep learning](https://github.com/cslr/dinrhiw2/wiki/Deep-learning-in-Dinrhiw2)** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, `test_data_residual.sh` uses a 20-40 layer residual neural network [20 layers work perfectly with a simple test problem, 40 layers still give reasonable results]). 
+  * NEW: finally made ADAM gradient descent optimizer the default which is FAST and gives often MUCH BETTER results..
   * There is partial support for complex valued neural networks.
   * multistart L-BFGS neural network 2nd order optimizer
   * drop out heuristics for deep learning code
