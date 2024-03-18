@@ -10,4 +10,6 @@ Dataset used is PIMA Diabetes public domain dataset available from Kaggle [site]
 
 * When using validation dataset Dinrhiw2 (requires source code modification to get this number) finds the best validation error `0.0696` and TensorFlow cannot really find good validation error and gives `0.180` after the first epoch and worse results in later epochs (overfits).
 
+* UPDATE: dinrhiw2 now also uses Adam optimizer which should give better results.
+
 Tomas Ukkonen [<tomas.ukkonen@iki.fi>](mailto:tomas.ukkonen@iki.fi)
