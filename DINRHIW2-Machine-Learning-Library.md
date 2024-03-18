@@ -26,15 +26,11 @@ Machine learning component contains:
   * 4th order Runge-Kutta numerical differential equation solver
   * quaternion, 3d matrix rotation and other codes
 
-Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES, Triple-DES, RSA..), arbitrary precision numbers (HMM requires arbitrary precision numbers) etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses C++11 features meaning that only a new GCC C++ compiler is likely to work. The project also compiles using Clang/LLVM compiler but is not fully tested using Clang.
+Additionally, the library contains basic linear algebra and various other general computer science algorithms like radix sorting (for floating point numbers through conversion code O(N)), hermite curve interpolation and cryptography (AES, DES, Triple-DES, RSA..), arbitrary precision numbers (HMM requires arbitrary precision numbers) etc. The compiler used is GCC <https://gcc.gnu.org/> and the build process uses GNU Makefile and autoconf. The library also uses C++20 features meaning that only a new GCC C++ compiler is likely to work. The project also compiles using Clang/LLVM compiler but is not fully tested using Clang.
 
 Since April 2017 there are ~100.000 lines of C++ code in the library.
 
 Compiles both on Linux and on Windows (GCC/Linux, MSYS2/MINGW). 
-
-**GCC >= 9.x compiler is needed because GCC 8.x compiler seem to have a bug in class random_device.**
-
-NOTE: Please use experimental branch (RBM_test) if possible as the main branch is not actively maintained.
 
 ## LICENSE
 
@@ -84,7 +80,7 @@ For mathematical documentation, read: [RBM notes](https://github.com/cslr/dinrhi
 
 Recurrent neural networks are activated using --recurrent DEPTH in nntool. For more information read:
 
-class rLBFGS_nnetwork<>
+class SGD_recurrent_nnetwork.h
 
 which trains basic recurrent nnetwork using LBFGS. For examples, look at src/neuralnetwork/tst/test.cpp.
 
@@ -93,7 +89,7 @@ which trains basic recurrent nnetwork using LBFGS. For examples, look at src/neu
   * cleanup the code and remove classes that are not needed and don't belong to this library
   * try to remove few direct x86 dependencies (cpuid instruction)
   * _PROPER DOCUMENTATION_ (these wiki pages are also slightly out of date)
-  * small things: write bash autocomplete scripts for nntool and dstool
+  * small things: write bash autocomplete scripts for nntool and dstool and make nntool work better in command-line
 
 
 ## PLATFORMS 
