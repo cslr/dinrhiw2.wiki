@@ -20,7 +20,7 @@ Machine learning component contains:
   * [EXPERIMENTAL CODE]: parallel tempering sampling
   * recurrent neural network code and code using BPTT algorithm
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
-  * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL). There is also experimental NVIDIA CUDA support but it is currently slow because of constant synchronizations between GPU RAM and PC's RAM which should be optimized.
+  * uses BLAS interface for matrix/vector math which is optimized for speed (OpenBLAS, Intel MKL, AMD BLIS). There is also experimental NVIDIA CUDA support but it is currently slow because of constant synchronizations between GPU RAM and PC's RAM which should be optimized.
   * supports CSV ascii file import/export
   * t-SNE dimension reduction, SOM self-organizing map (slow), simplex optimization
   * 4th order Runge-Kutta numerical differential equation solver
@@ -38,7 +38,7 @@ NOTE: Please use experimental branch (RBM_test) if possible as the main branch i
 
 ## LICENSE
 
-Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries ((zlib,) gmp and blas).
+Releases are distributed using GNU GPL license. Links with BSD/LGPL libraries ( gmp, blas and python (python dependency can be removed)).
 
 Author (Tomas Ukkonen) keeps full rights to use library in anyway he wants in the future including releases under different licenses.
 
