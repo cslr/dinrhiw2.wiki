@@ -7,7 +7,7 @@ Machine learning component contains:
   * unix commands line tools to do machine learning from scripts (nntool, dstool)
   * C++ implementation (CPU) means that the library should be better than Python or Java in real-time and stand-alone applications (binaries for laptops without fast GPU)
   * **[deep learning](https://github.com/cslr/dinrhiw2/wiki/Deep-learning-in-Dinrhiw2)** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, `test_data_residual.sh` uses a 20-40 layer residual neural network [20 layers work perfectly with a simple test problem, 40 layers still give reasonable results]). 
-  * NEW: finally made ADAM gradient descent optimizer the default which is FAST and gives often MUCH BETTER results..
+  * finally implemented popular ADAM gradient descent optimizer which is FAST and gives often MUCH BETTER results..
   * There is partial support for complex valued neural networks. I have also implemented sgrad optimizer (nntool) and PCA/ICA codes which uses my experimental number system where circular convolution is number multiplication (see in the docs my research article about it, results are currently slightly worse with my superresolutional numbers).
   * multistart L-BFGS neural network 2nd order optimizer
   * drop out heuristics for deep learning code
