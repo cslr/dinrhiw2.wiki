@@ -45,7 +45,7 @@ Implement more modern algorithms (C++):
   * add cuBLAS support for accelerated BLAS routines (current experimental CUDA implementation is very slow  (continuous data transfers between CPU and GPU))
   * convolutional (sparse) neural networks
   * LSTM RNNs
-  * tranformer neural networks+attention mechanism
+  * transformer neural networks+attention mechanism
 
 ## DOCUMENTATION
 
