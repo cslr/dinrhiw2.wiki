@@ -42,6 +42,8 @@ Author (Tomas Ukkonen) keeps full rights to use library in anyway he wants in th
 
 Implement more modern algorithms (C++): 
 
+  * Sparse ICA algorithms are useful
+
   * add cuBLAS support for accelerated BLAS routines (current experimental CUDA implementation is very slow  (continuous data transfers between CPU and GPU))
   * convolutional (sparse) neural networks
   * LSTM RNNs
