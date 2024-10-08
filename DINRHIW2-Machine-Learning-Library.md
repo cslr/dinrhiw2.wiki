@@ -44,8 +44,6 @@ Implement more modern algorithms (C++):
 
   * underdetermined ICA algorithms are useful
 
-  * hopfield neural networks
-
   * add cuBLAS support for accelerated BLAS routines (current experimental CUDA implementation is very slow  (continuous data transfers between CPU and GPU))
   * convolutional (sparse) neural networks
   * LSTM RNNs
