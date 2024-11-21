@@ -1,4 +1,4 @@
-Developed between 2002-2004, 2013-2024. Picture: GB-RBM reconstructed data (red) from examples (green). Variance/probability distribution of the input data is approximated more or less correctly.
+Developed between 2002-2004, 2013-2024. Picture: Cart-Pole test problem is learnt by reinforcement learning code.
 
 ![CartPole optimization results](https://github.com/cslr/dinrhiw2/blob/180824-sync/docs/cartpole2-score.png)
 
