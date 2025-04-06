@@ -17,6 +17,7 @@ Machine learning component contains:
   * Variational Autoencoder code (VAE.h / VAE.cpp)
   * [EXPERIMENTAL CODE]: restricted boltzmann machines (RBM): GB-RBM & BB-RBM. (DBN.h / GBRBM.h / BBRBM.h)
   * basic reinforcement learning code (discrete/continuous actions, continuous states)
+  * [EXPERIMENTAL CODE]: evolution strategies to learn good neural network players/strategies (in iterated prisoner's dilemma test problem)
   * [EXPERIMENTAL CODE]: parallel tempering sampling
   * recurrent neural network code and code using BPTT algorithm
   * multi-threaded (multicore CPUs) code to support parallel search/optimization (std::threads and OpenMP)
