@@ -4,7 +4,7 @@ Developed between 2002-2004, 2013-2025. Picture: Cart-Pole simple test problem i
 
 Machine learning component contains: 
 
-  * unix commands line tools to do machine learning from scripts (nntool, dstool)
+  * unix commands line tools to do machine learning (nntool, dstool)
   * C++ implementation (CPU) means that the library should be better than Python or Java in real-time and stand-alone applications (binaries for regular/older laptops without fast GPU)
   * **[deep learning](https://github.com/cslr/dinrhiw2/wiki/Deep-learning-in-Dinrhiw2)** works reasonable well with nntool (_test_titanic.sh_ and leaky ReLU non-linearity, `test_data_residual.sh` uses a 20-40 layer residual neural network [20 layers work perfectly with a simple test problem, 40 layers still give reasonable results]). 
   * finally implemented popular ADAM gradient descent optimizer which is FAST and gives often MUCH BETTER results..
